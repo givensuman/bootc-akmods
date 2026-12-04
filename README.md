@@ -1,13 +1,13 @@
-![fedora-akmods-image logo](./assets/logo.png)
+![bootc-akmods-image logo](./assets/logo.png)
 
-# fedora-akmods-image
+# bootc-akmods-image
 
 a fedora image configured with akmods
 
 ### Usage
 
 ```bash
-sudo bootc switch ghcr.io/givensuman/fedora-akmods-image
+sudo bootc switch ghcr.io/givensuman/bootc-akmods-image
 ```
 
 although you probably don't want that as this image does not have a graphical environment configured.
@@ -15,7 +15,7 @@ although you probably don't want that as this image does not have a graphical en
 For most uses, this will be a layer in custom images:
 
 ```Dockerfile
-FROM ghcr.io/givensuman/fedora-akmods-image
+FROM ghcr.io/givensuman/bootc-akmods-image
 
 RUN dnf5 -y install @gnome-desktop
 
@@ -25,7 +25,7 @@ RUN bootc container lint
 or as a build step, using the following exported overlay:
 
 ```Dockerfile
-FROM ghcr.io/givensuman/fedora-akmods-image AS akmods
+FROM ghcr.io/givensuman/bootc-akmods-image AS akmods
 FROM quay.io/fedora/fedora-silverblue
 
 COPY --from=akmods /usr/share/modules/akmods /tmp/modules/akmods
