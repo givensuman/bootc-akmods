@@ -6,6 +6,9 @@ createdAt: 2000-01-01T00:00:00Z
 description: a bootc image configured with akmods
 license: MIT
 homeURL: https://github.com/givensuman/bootc-akmods-image
+containersImages:
+  - name: bootc
+    image: ghcr.io/givensuman/bootc-akmods-image:latest
 maintainers:
   - name: Given Suman
     email: givensuman@duck.com
