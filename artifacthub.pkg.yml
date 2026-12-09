@@ -1,14 +1,14 @@
 # https://github.com/artifacthub/hub/blob/master/docs/metadata/artifacthub-pkg.yml
 version: v1.0.0
-name: bootcakmodsimage
-displayName: bootc-akmods-image
+name: akmods
+displayName: bootc-akmods
 createdAt: 2000-01-01T00:00:00Z
 description: a bootc image configured with akmods
 license: MIT
-homeURL: https://github.com/givensuman/bootc-akmods-image
+homeURL: https://github.com/givensuman/bootc-akmods
 containersImages:
   - name: bootc
-    image: ghcr.io/givensuman/bootc-akmods-image:latest
+    image: ghcr.io/givensuman/bootc-akmods:latest
 maintainers:
   - name: Given Suman
     email: givensuman@duck.com

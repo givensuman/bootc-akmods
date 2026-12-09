@@ -21,8 +21,6 @@ RUN mkdir /out && for m in $(rpm -qa 'akmod-*' --qf '%{NAME}\n'); do \
 
 FROM ${BASE}
 
-# The module dir is the single source of truth: this build runs it, and
-# bootc-desktop-image copies it out of this image and runs it too.
 COPY --from=builder /out /usr/share/modules/akmods/rpms
 COPY --from=builder /kver /usr/share/modules/akmods/kver
 COPY ./files /usr/share/modules/akmods/files

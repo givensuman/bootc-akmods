@@ -12,7 +12,7 @@ lint:
 
 # Build the image
 build:
-    podman build -t bootc-akmods-image:dev .
+    podman build -t bootc-akmods:dev .
 
 # Run the GitHub workflow
 ci:
